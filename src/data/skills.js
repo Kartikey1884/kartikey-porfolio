@@ -1,68 +1,71 @@
+
 const skills = [
   {
-    category: "Frontend",
+    category: "Programming Languages",
+    technologies: [
+      "Python",
+      "C++",
+      "JavaScript",
+      "TypeScript",
+    ],
+  },
+  {
+    category: "AI / ML Engineering",
+    technologies: [
+      "LLMs",
+      "RAG",
+      "LangChain",
+      "AI Agents",
+      "FAISS",
+      "Pinecone",
+      "Hugging Face",
+      "OpenAI API",
+      "Groq API",
+      "STT",
+      "TTS",
+    ],
+  },
+  {
+    category: "Backend & APIs",
+    technologies: [
+      "FastAPI",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "WebSockets",
+      "JWT Authentication",
+    ],
+  },
+  {
+    category: "Frontend Development",
     technologies: [
       "HTML",
       "CSS",
-      "JavaScript",
-      "TypeScript",
       "React",
       "Next.js",
       "Tailwind CSS",
       "Redux",
     ],
   },
-
-  {
-    category: "Backend",
-    technologies: [
-      "Python",
-      "FastAPI",
-      "Node.js",
-      "Express.js",
-      "REST APIs",
-      "WebSockets",
-      "JWT",
-    ],
-  },
-
-  {
-    category: "AI / ML",
-    technologies: [
-      "Machine Learning",
-      "LLMs",
-      "RAG",
-      "LangChain",
-      "FAISS",
-      "Pinecone",
-      "HuggingFace",
-      "STT",
-      "TTS",
-    ],
-  },
-
   {
     category: "Databases",
     technologies: [
       "PostgreSQL",
-      "MySQL",
       "MongoDB",
+      "MySQL",
       "Redis",
-      "DynamoDB",
     ],
   },
-
   {
-    category: "DevOps & Cloud",
+    category: "Tools & Infrastructure",
     technologies: [
       "Docker",
       "AWS EC2",
       "AWS S3",
-      "RabbitMQ",
-      "CI/CD",
       "Linux",
       "Git & GitHub",
       "GitHub Actions",
+      "CI/CD",
     ],
   },
 ];
