@@ -1,3 +1,4 @@
+
 import "./About.css";
 import SectionHeading from "../../layout/sectionHeading/sectionHeading";
 
@@ -5,36 +6,36 @@ function About() {
   return (
     <section id="about" className="about">
       <div className="about__container">
-        <SectionHeading 
+        <SectionHeading
           eyebrow="About"
           title="A little about me"
-          description="I’m an AI/ML developer and backend engineer interested in building practical AI systems, scalable APIs, and real-time applications."
+          description="I'm an AI/ML Developer focused on building practical AI applications and backend systems. I enjoy working with LLMs, designing APIs, and turning ideas into reliable software."
         />
 
         <div className="about__highlights">
-          <div className="about__highlight">
+          <article className="about__highlight">
             <h3>AI / ML</h3>
             <p>
-              Building intelligent applications using LLMs,
-              RAG pipelines, embeddings, and AI APIs.
+              Working with LLMs, RAG pipelines, embeddings, and AI agents
+              to build applications that solve real problems.
             </p>
-          </div>
+          </article>
 
-          <div className="about__highlight">
-            <h3>Backend</h3>
+          <article className="about__highlight">
+            <h3>Backend Engineering</h3>
             <p>
-              Developing scalable APIs and real-time systems
-              using FastAPI, Node.js, WebSockets, and databases.
+              Building APIs and real-time applications with FastAPI,
+              WebSockets, databases, and backend integrations.
             </p>
-          </div>
+          </article>
 
-          <div className="about__highlight">
-            <h3>Full Stack</h3>
+          <article className="about__highlight">
+            <h3>Full-Stack Development</h3>
             <p>
-              Connecting modern frontend applications with
-              robust backend services.
+              Connecting frontend interfaces with backend services
+              to create complete, usable applications.
             </p>
-          </div>
+          </article>
         </div>
       </div>
     </section>
