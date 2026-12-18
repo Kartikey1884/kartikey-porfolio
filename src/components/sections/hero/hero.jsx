@@ -1,3 +1,4 @@
+
 import "./hero.css";
 import profile from "../../../data/profile";
 
@@ -7,20 +8,23 @@ function Hero() {
       <div className="hero__container">
         <div className="hero__content">
           <p className="hero__greeting">
-            Hi, I'm
+            Hello, I'm {profile.name}
           </p>
 
-          <h1 className="hero__name">
-            {profile.name}
+          <h1 className="hero__role">
+            {profile.role}
           </h1>
 
-          <h2 className="hero__role">
-            {profile.role}
-          </h2>
-
           <p className="hero__description">
-            I build AI-powered applications and scalable
-            backend systems with modern technologies.
+            I build AI-powered applications and backend systems,
+            with a focus on LLM integrations, AI agents, APIs
+            and real-time applications.
+          </p>
+
+          <p className="hero__technologies">
+            Python <span>·</span> FastAPI <span>·</span> LLMs
+            <span> · </span> RAG <span>·</span> WebSockets
+            <span> · </span> React
           </p>
 
           <div className="hero__actions">
@@ -28,7 +32,7 @@ function Hero() {
               href="#projects"
               className="hero__button hero__button--primary"
             >
-              View Projects
+              Explore Projects <span aria-hidden="true">↗</span>
             </a>
 
             <a
@@ -47,4 +51,3 @@ function Hero() {
 }
 
 export default Hero;
-
