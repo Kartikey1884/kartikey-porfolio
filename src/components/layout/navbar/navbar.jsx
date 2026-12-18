@@ -1,10 +1,7 @@
 import { useState } from "react";
 import "./navbar.css";
 
-function Navbar({
-   theme, 
-   onToggleTheme 
-  }) {
+function Navbar({ theme, onToggleTheme }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   function toggleMenu() {
@@ -27,15 +24,12 @@ function Navbar({
   return (
     <header className="navbar">
       <div className="navbar__container">
-        <a
-          href="#home"
-          className="navbar__logo"
-          onClick={closeMenu}
-        >
-          Kartikey Rai
+        <a href="#home" className="navbar__logo" onClick={closeMenu}>
+          Kartikey Rai<span>.</span>
         </a>
 
         <nav
+          id="primary-navigation"
           className={
             isMenuOpen
               ? "navbar__nav navbar__nav--open"
@@ -65,8 +59,9 @@ function Navbar({
                 ? "Switch to dark mode"
                 : "Switch to light mode"
             }
+            title="Toggle theme"
           >
-            {theme === "light" ? "🌙" : "☀️"}
+            {theme === "light" ? "☾" : "☀"}
           </button>
 
           <button
@@ -74,11 +69,10 @@ function Navbar({
             className="navbar__menu-button"
             onClick={toggleMenu}
             aria-label={
-              isMenuOpen
-                ? "Close navigation menu"
-                : "Open navigation menu"
+              isMenuOpen ? "Close navigation menu" : "Open navigation menu"
             }
             aria-expanded={isMenuOpen}
+            aria-controls="primary-navigation"
           >
             {isMenuOpen ? "✕" : "☰"}
           </button>
